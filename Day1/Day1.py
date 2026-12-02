@@ -23,6 +23,6 @@ def part2(entry):
     print('part 2 : ', reduce(lambda a, b : a*b,[x[0] for x in Counter(input).most_common()[-3:]]))
 
 if __name__ == "__main__":
-    input = sys.argv[1]
+    input = sys.argv[1] if len(sys.argv) > 1 else "input.txt"
     part1(input)
     part2(input)

@@ -5,7 +5,7 @@ Python 3.14 [Advent of Code](https://adventofcode.com/)
 ## Results
 
 * [Day 1](Day1):⭐️⭐️ (functools.reduce, collections.Counter)
-* [Day 2](Day2):
+* [Day 2](Day2):⭐️⭐️ (itertools.cycle, next)
 * [Day 3](Day3):
 * [Day 4](Day4):
 * [Day 5](Day5):
